@@ -33,14 +33,12 @@
 	text-transform: uppercase;
 }
 
-.news-featured-section,
 .news-timeline,
 .news-year-posts {
 	display: grid;
 	gap: 1.5rem;
 }
 
-.news-section-heading h2,
 .news-year-marker h2 {
 	color: var(--color-accent-dark);
 	font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -48,16 +46,6 @@
 	font-weight: 900;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
-}
-
-.news-featured-post .post-grid-container {
-	border-color: rgba(228, 87, 46, 0.28);
-	box-shadow: 0 22px 55px rgba(20, 32, 51, 0.13);
-	grid-template-columns: minmax(20rem, 0.52fr) minmax(0, 1fr);
-}
-
-.news-featured-post .heading {
-	font-size: clamp(1.85rem, 3vw, 2.55rem);
 }
 
 .news-year-section {
@@ -150,7 +138,6 @@
 		padding: 3rem 0 4rem;
 	}
 
-	.news-featured-post .post-grid-container,
 	.news-year-section {
 		grid-template-columns: 1fr;
 	}

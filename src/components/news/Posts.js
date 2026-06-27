@@ -40,8 +40,7 @@ const groupByYear = (posts) => posts.reduce((groups, post) => {
 }, []);
 
 const NPosts = () => {
-const [featuredPost, ...remainingPosts] = NewsPosts().map(preparePost);
-const groupedPosts = groupByYear(remainingPosts);
+const groupedPosts = groupByYear(NewsPosts().map(preparePost));
 
 return (
 	<div className="news-page">
@@ -50,15 +49,6 @@ return (
 			<h1>News</h1>
 			<p>Selected talks, media coverage, research milestones, and project updates from CAV-Lab.</p>
 		</header>
-
-		{featuredPost && (
-			<section className="news-featured-section" aria-labelledby="featured-news-title">
-				<div className="news-section-heading">
-					<h2 id="featured-news-title">Featured</h2>
-				</div>
-				<Post index={0} post={featuredPost} className="news-featured-post" />
-			</section>
-		)}
 
 		<div className="news-timeline">
 			{groupedPosts.map((group) => (

@@ -6,7 +6,6 @@ import Highlight from "../shared/Post";
 import YoutubeHighlight from './YoutubeHighlight';
 
 const highlightedNewsTitles = [
-    "CAV-Lab Research on Trusted Automated Vehicles Presented at Defence Autonomy Event",
 ];
 
 function Highlights() {
