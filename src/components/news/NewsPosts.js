@@ -26,16 +26,6 @@ const NewsPosts = () => {
 const newsPosts = [
 
 {
-	title: "New Preprint: Teaching Vision-Language-Action Driving Models to Follow the Highway Code",
-	body: `Vision-language-action (VLA) models can describe the Highway Code fluently and still fail to follow it on the road. A new preprint from CAV-Lab and George Washington University brings traffic rules into the training process itself. Provisions on safe speed, safe following distance and the hierarchy of road users are encoded as executable logic over the driving scene, and the model is rewarded for complying with them during neurosymbolic reinforcement-learning fine-tuning. On held-out CARLA driving data, the best variant raised the overall rule pass rate from 92.9% to 97.6% over the supervised baseline and improved action prediction. Because each rule is written as logic, an assessor can read, trace and test it.`,
-	links: [
-		{ label: "Read the preprint", url: "https://arxiv.org/abs/2611.20648" },
-	],
-	category: "Research",
-	date: "11/2026"
-	},
-
-{
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
 	body: `HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, held its kick-off meeting in Leuven, hosted by Transport & Mobility Leuven. The project models how human driving behaviour changes through learning, familiarity and habituation, a factor largely missing from the models used to develop and validate automated vehicles. CAV-Lab, working with SAFEAD AB and the FZI Research Center for Information Technology, will develop a human-like AI driver that uses neurosymbolic generative AI to combine learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
 	category: "Project",
@@ -67,33 +57,9 @@ const newsPosts = [
 	},
 
 {
-	title: "CAV-Lab Paper on Evidence Challenges for Automated Vehicle Regulation Published at SAFECOMP 2026",
-	body: `The paper "From 'Careful and Competent' to Demonstrably Safe: Evidence Challenges for Automated Vehicle Regulation", by Nick Reed, Paul Spence, Amal Aldhamari and Saber Fallah, has been published in the proceedings of the International Conference on Computer Safety, Reliability, and Security. It examines the evidence needed to show that an automated vehicle meets the "careful and competent driver" benchmark set by the UK Automated Vehicles Act 2024.`,
-	links: [
-		{ label: "Read the paper", url: "https://doi.org/10.1007/978-3-032-35506-5_32" },
-	],
-	category: "Research",
-	date: "09/2026"
-	},
-
-{
 	title: "Keynote on the UK Regulatory Roadmap for Autonomous Vehicles at FISITA-SAE Conference in China",
 	body: `Prof Fallah delivered a keynote on the UK's regulatory roadmap for the deployment of autonomous vehicles at the FISITA-SAE Conference in Changchun. During the same visit he gave talks on safe and trustworthy AI for autonomous driving at Tsinghua University in Beijing and at Jiangnan University in Wuxi, and met FAW Group to discuss software-defined and intelligent vehicles.`,
 	category: "Talk",
-	date: "08/2026"
-	},
-
-{
-	title: "Prof Fallah Guest Edits Automotive Innovation Feature Topic on AI Safety for Autonomous Driving",
-	body: `Prof Fallah is a Guest Editor, with Prof Jun Li and Prof Hong Wang of Tsinghua University and Prof Yang Li of Hunan University, of a new Automotive Innovation Feature Topic on AI safety across the full lifecycle of autonomous vehicles. Topics include safety-by-design architectures and SOTIF, formal verification and runtime assurance, robustness under distribution shift, critical-scenario generation, and safety assurance for foundation models. The manuscript submission deadline is March 2027.`,
-	category: "Research",
-	date: "08/2026"
-	},
-
-{
-	title: "Expert Comment on the UK's £130 Million Investment in Zero-Emission and Self-Driving Vehicles",
-	body: `In a University of Surrey expert comment on the Government's investment of nearly £130 million in the next generation of zero-emission and self-driving vehicles, Prof Fallah argued that innovation must be matched by stronger manufacturing and supply chains, and that AI will become increasingly important to the vehicles of the future.`,
-	category: "Media",
 	date: "08/2026"
 	},
 
