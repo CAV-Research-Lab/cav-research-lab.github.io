@@ -78,7 +78,7 @@ export const fundingGroups = [
   {
     title: 'EU Commission:',
     items: [
-      'HARMO: Human-Aware Road Mobility Optimization (£220K), Jan. 2027 – present.',
+      'HARMO: Human-Aware Road Mobility Optimisation (£220K), Oct. 2026 – present.',
       'Powering EU Net Zero Future by Escalating Zero Emission HDVs and Logistic Intelligence (£350K), Jan. 2023 - Jan. 2026',
       'Optimization of scalable real-time models and functional testing for e-drive concepts (£250K), Oct. 2017 – Nov. 2020.',
       'Improved Trustworthiness and Weather-Independence of Conditionally Automated Vehicles in Mixed Traffic Scenarios (£350K), June 2017 – Oct. 2020.',

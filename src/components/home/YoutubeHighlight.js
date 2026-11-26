@@ -15,7 +15,7 @@ const youtubeHighlights = [
         videoId: 'nuHHnWmESXM',
         title: 'Embodied AI: Invisible Cues',
         paragraphs: [
-            'This webinar brings together experts from Waymo, Waye, Fusion Processing Ltd, ITS Leeds, RiDC, and TH Ingolstadt to explore how embodied artificial intelligence can enable safer, more inclusive, and more human-centred autonomous systems.',
+            'This webinar brings together experts from Waymo, Wayve, Fusion Processing Ltd, ITS Leeds, RiDC, and TH Ingolstadt to explore how embodied artificial intelligence can enable safer, more inclusive, and more human-centred autonomous systems.',
             'The panel covers technical foundations, human factors and inclusivity, and AI safety, forming part of an ongoing research dialogue on safe and trusted AI for autonomous mobility.',
         ],
         url: 'https://www.youtube.com/watch?v=nuHHnWmESXM',

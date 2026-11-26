@@ -26,6 +26,99 @@ const NewsPosts = () => {
 const newsPosts = [
 
 {
+	title: "New Preprint: Teaching Vision-Language-Action Driving Models to Follow the Highway Code",
+	body: `Vision-language-action (VLA) models can describe the Highway Code fluently and still fail to follow it on the road. A new preprint from CAV-Lab and George Washington University brings traffic rules into the training process itself. Provisions on safe speed, safe following distance and the hierarchy of road users are encoded as executable logic over the driving scene, and the model is rewarded for complying with them during neurosymbolic reinforcement-learning fine-tuning. On held-out CARLA driving data, the best variant raised the overall rule pass rate from 92.9% to 97.6% over the supervised baseline and improved action prediction. Because each rule is written as logic, an assessor can read, trace and test it.`,
+	links: [
+		{ label: "Read the preprint", url: "https://arxiv.org/abs/2611.20648" },
+	],
+	category: "Research",
+	date: "11/2026"
+	},
+
+{
+	title: "Prof Fallah to Lead Surrey's New MSc AI in Engineering",
+	body: `Prof Fallah is Programme Lead for the University of Surrey's new MSc AI in Engineering, which takes its first students in 2027. The programme covers AI across the engineering lifecycle, from conceptual design and optimisation to cyber-physical systems and digital twins. It is built around one professional skill, namely verifying an AI output against first principles, the relevant standard and an independent test, so that graduates can apply AI in work that withstands professional scrutiny.`,
+	category: "Education",
+	date: "11/2026"
+	},
+
+{
+	title: "Prof Fallah to Give Keynote at Westminster eForum Conference on Connected and Autonomous Vehicles",
+	body: `On 14 December 2026, Prof Fallah will deliver a keynote at the Westminster eForum policy conference "Next steps for connected and autonomous vehicles", alongside speakers from Parliament, industry, transport authorities and road safety organisations. The keynote addresses the evidence that should be required before an AI system is trusted to drive on UK roads, and how its safety should be assessed once it is operating.`,
+	category: "Talk",
+	date: "11/2026"
+	},
+
+{
+	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
+	body: `HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, held its kick-off meeting in Leuven, hosted by Transport & Mobility Leuven. The project models how human driving behaviour changes through learning, familiarity and habituation, a factor largely missing from the models used to develop and validate automated vehicles. CAV-Lab, working with SAFEAD AB and the FZI Research Center for Information Technology, will develop a human-like AI driver that uses neurosymbolic generative AI to combine learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
+	category: "Project",
+	date: "10/2026"
+	},
+
+{
+	title: "Legal and Ethical Frameworks for Autonomous Vehicle AI Discussed in Parliament",
+	body: `Prof Fallah took part in a session on legal and ethical frameworks in autonomous vehicle AI, hosted by the All-Party Parliamentary Group on Artificial Intelligence. He highlighted three issues for policy: the regulatory difference between "automated" and "autonomous" vehicles, the effect on public finances if robotaxis replace taxi drivers, and cybersecurity threats that target an AI system's perception and decision-making without breaching the vehicle's software.`,
+	category: "Policy",
+	date: "10/2026"
+	},
+
+{
+	title: "Prof Fallah Contributes to ITV News Report on Robotaxis in London",
+	body: `Prof Fallah contributed expert commentary to an ITV News report asking whether Londoners would take a self-driving taxi. Almost everyone interviewed on the street said no, citing trust. His position is that robotaxis could bring more accessible transport and potentially safer journeys, provided their introduction is supported by clear UK regulation, robust safety evidence, accountability when something goes wrong, and continued evaluation after deployment.`,
+	links: [
+		{ label: "LinkedIn post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7515836718554705920/" },
+	],
+	category: "Media",
+	date: "10/2026"
+	},
+
+{
+	title: "CAV-Lab Visual Positioning Technology Joins Innovate UK ICURe Explore",
+	body: `CAV-Lab researcher Barkin Dagda has joined the Innovate UK ICURe Explore programme, with Prof Fallah as Principal Scientific Advisor, to explore commercial applications of a vision-based continual learning algorithm for positioning and navigation where GPS is denied or unavailable. Candidate markets include drones, smart buildings, construction, agriculture, manufacturing and logistics.`,
+	category: "Innovation",
+	date: "09/2026"
+	},
+
+{
+	title: "CAV-Lab Paper on Evidence Challenges for Automated Vehicle Regulation Published at SAFECOMP 2026",
+	body: `The paper "From 'Careful and Competent' to Demonstrably Safe: Evidence Challenges for Automated Vehicle Regulation", by Nick Reed, Paul Spence, Amal Aldhamari and Saber Fallah, has been published in the proceedings of the International Conference on Computer Safety, Reliability, and Security. It examines the evidence needed to show that an automated vehicle meets the "careful and competent driver" benchmark set by the UK Automated Vehicles Act 2024.`,
+	links: [
+		{ label: "Read the paper", url: "https://doi.org/10.1007/978-3-032-35506-5_32" },
+	],
+	category: "Research",
+	date: "09/2026"
+	},
+
+{
+	title: "Keynote on the UK Regulatory Roadmap for Autonomous Vehicles at FISITA-SAE Conference in China",
+	body: `Prof Fallah delivered a keynote on the UK's regulatory roadmap for the deployment of autonomous vehicles at the FISITA-SAE Conference in Changchun. During the same visit he gave talks on safe and trustworthy AI for autonomous driving at Tsinghua University in Beijing and at Jiangnan University in Wuxi, and met FAW Group to discuss software-defined and intelligent vehicles.`,
+	category: "Talk",
+	date: "08/2026"
+	},
+
+{
+	title: "Prof Fallah Guest Edits Automotive Innovation Feature Topic on AI Safety for Autonomous Driving",
+	body: `Prof Fallah is a Guest Editor, with Prof Jun Li and Prof Hong Wang of Tsinghua University and Prof Yang Li of Hunan University, of a new Automotive Innovation Feature Topic on AI safety across the full lifecycle of autonomous vehicles. Topics include safety-by-design architectures and SOTIF, formal verification and runtime assurance, robustness under distribution shift, critical-scenario generation, and safety assurance for foundation models. The manuscript submission deadline is March 2027.`,
+	category: "Research",
+	date: "08/2026"
+	},
+
+{
+	title: "Expert Comment on the UK's £130 Million Investment in Zero-Emission and Self-Driving Vehicles",
+	body: `In a University of Surrey expert comment on the Government's investment of nearly £130 million in the next generation of zero-emission and self-driving vehicles, Prof Fallah argued that innovation must be matched by stronger manufacturing and supply chains, and that AI will become increasingly important to the vehicles of the future.`,
+	category: "Media",
+	date: "08/2026"
+	},
+
+{
+	title: "Webinar: Can AI Ever Be a \"Careful and Competent Driver\"?",
+	body: `Prof Fallah and Prof Clare Mutzenich of Loughborough University moderated a webinar on safety, ethics and evidence in automated driving, with Prof John McDermid (University of York), Dr Nick Reed (Reed Mobility) and Jamie Hodsdon (Waymo). The panel examined what "careful and competent" means when the driver is an AI system, whether safety can be captured in a single metric, and what evidence regulators, industry and the public should expect.`,
+	videoUrl: "46nfew-IQ2Y",
+	date: "05/2026"
+	},
+
+{
 	title: "Prof Fallah Featured on The Age of AI Podcast on Autonomous Vehicles",
 	body: `Autonomous vehicles are no longer a future promise; they are becoming a real-world, high-stakes systems challenge. In the latest episode of The Age of AI, Lara Lewington and Ben Clark unpack the technology, strategy, and ethics behind this shift, from Waymo's large-scale robotaxi deployment to Wayve's adaptive AI approach in the UK. Prof Saber Fallah contributes expert insight on one of the hardest challenges in autonomous driving: enabling AI systems to generalise safely in unpredictable situations they have never seen before. The episode explores why autonomous vehicles are not only a software problem, but also a societal one.`,
 	videoUrl: "K0z9QNTd6XA",

@@ -3,7 +3,23 @@ export const publicationGroups = [
     year: '2026',
     publications: [
       {
-        title: 'ANDRE: An Attention-based Neuro-symbolic Differentiable Rule Extractor.',
+        title: 'Competent Autonomous Driving Through Fine Tuning Vision Language Action Models with Symbolic Traffic Rules.',
+        url: 'https://arxiv.org/abs/2611.20648',
+      },
+      {
+        title: 'From "Careful and Competent" to Demonstrably Safe: Evidence Challenges for Automated Vehicle Regulation, International Conference on Computer Safety, Reliability, and Security (SAFECOMP).',
+        url: 'https://doi.org/10.1007/978-3-032-35506-5_32',
+      },
+      {
+        title: 'Calibrated Partial Resets: Preventing Policy Collapse in Continual Reinforcement Learning.',
+        url: 'https://arxiv.org/abs/2607.24996',
+      },
+      {
+        title: 'Learning Continually at Peak Performance with Continuous Continual Backpropagation.',
+        url: 'https://openreview.net/forum?id=UJqXhFFzKu',
+      },
+      {
+        title: 'ANDRE: An Attention-based Neuro-symbolic Differentiable Rule Extractor for Inductive Logic Programming.',
         url: 'https://arxiv.org/abs/2605.04193',
       },
       {
@@ -13,10 +29,6 @@ export const publicationGroups = [
       {
         title: 'VLM-Guided Reinforcement Learning for Emergency Braking in Occluded Pedestrian Crossing.',
         url: 'https://www.researchgate.net/search/publication?q=VLM-Guided%20Reinforcement%20Learning%20for%20Emergency%20Braking%20in%20Occluded%20Pedestrian%20Crossing',
-      },
-      {
-        title: 'Offline Reinforcement Learning using Human-Aligned Reward Labeling for Autonomous Emergency Braking in Occluded Pedestrian Crossing.',
-        url: 'https://doi.org/10.2139/ssrn.6441775',
       },
       {
         title: 'Toward Safe Autonomous Highway Driving Policies using a Neuro-Symbolic Deep Reinforcement Learning Approach, Transportation Research Record.',
@@ -51,10 +63,6 @@ export const publicationGroups = [
         title: 'Offline Reinforcement Learning using Human-Aligned Reward Labeling for Autonomous Emergency Braking in Occluded Pedestrian Crossing.',
         url: 'https://arxiv.org/abs/2504.08704',
       },
-      {
-        title: 'Neural Lyapunov Function Approximation with Self-Supervised Reinforcement Learning.',
-        url: 'https://arxiv.org/abs/2503.15629',
-      },
     ],
   },
   {
@@ -82,6 +90,10 @@ export const publicationGroups = [
     year: '2023',
     publications: [
       {
+        title: 'Human-like Autonomous Driving on Dense Traffic.',
+        url: 'https://arxiv.org/abs/2310.02477',
+      },
+      {
         title: 'Symbolic Imitation Learning: From Black-Box to Explainable Driving Policies.',
         url: 'https://arxiv.org/pdf/2309.16025.pdf',
       },
@@ -98,7 +110,7 @@ export const publicationGroups = [
         url: 'https://openreview.net/pdf?id=jfU2Xv84_O',
       },
       {
-        title: 'Adaptive PID Control using Deep Reinforcement Learning for Local-Remote Teleoperation with Stochastic Time Delays.',
+        title: 'Adaptive PD Control using Deep Reinforcement Learning for Local-Remote Teleoperation with Stochastic Time Delays, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).',
         url: 'https://arxiv.org/pdf/2305.16979.pdf',
       },
       {
@@ -110,7 +122,7 @@ export const publicationGroups = [
         url: 'https://arxiv.org/pdf/2209.08169.pdf',
       },
       {
-        title: 'Hybrid fleet capacitated vehicle routing problem with flexible Monte–Carlo Tree search.',
+        title: 'Hybrid fleet capacitated vehicle routing problem with flexible Monte–Carlo Tree search, International Journal of Systems Science: Operations & Logistics.',
         url: 'https://www.tandfonline.com/doi/epdf/10.1080/23302674.2022.2102265?needAccess=true',
       },
     ],
@@ -119,16 +131,8 @@ export const publicationGroups = [
     year: '2022',
     publications: [
       {
-        title: 'Hybrid fleet capacitated vehicle routing problem with flexible Monte–Carlo Tree search, J. of System Science: Operation & Logistic.',
-        url: 'https://www.tandfonline.com/doi/epdf/10.1080/23302674.2022.2102265?needAccess=true&role=button',
-      },
-      {
         title: 'Stability Analysis with LMI Based Distributed H Controller for Vehicle Platooning under Random Multiple Packet Drop, IEEE Tran. on Int. Transportation Systems.',
         url: 'https://ieeexplore.ieee.org/abstract/document/9868265',
-      },
-      {
-        title: 'Planning for Autonomous Driving via Interaction-Aware Probabilistic Action Policies, IEEE ACCESS.',
-        url: 'Planning for Autonomous Driving via Interaction-Aware Probabilistic Action Policies, IEEE ACCESS.',
       },
       {
         title: 'Learning an Interpretable Model for Driver Behavior Prediction with Inductive Biases, IEEE/RSJ International Conference on Intelligent Robots and Systems.',
@@ -182,10 +186,6 @@ export const publicationGroups = [
       {
         title: 'ARC: Adversarially Robust Control Policies for Autonomous Vehicles, Conference on Intelligent Transportation Systems (ITSC).',
         url: 'https://ieeexplore.ieee.org/document/9564579',
-      },
-      {
-        title: 'Self-adaptive Torque Vectoring Controller Using Reinforcement Learning, Conference on Intelligent Transportation Systems (ITSC).',
-        url: 'https://ieeexplore.ieee.org/document/9564494',
       },
       {
         title: 'Weakly Supervised Reinforcement Learning for Autonomous Highway Driving via Virtual Safety Cages, Journal of Sensors.',
@@ -344,6 +344,27 @@ export const publicationGroups = [
 ];
 
 const cvImpactItems = [
+  {
+    year: '2026',
+    category: 'Public engagement',
+    title: 'Keynote at the FISITA-SAE Conference in Changchun on the UK regulatory roadmap for autonomous vehicle deployment, with invited talks at Tsinghua University and Jiangnan University.',
+  },
+  {
+    year: '2026',
+    category: 'Public engagement',
+    title: 'Guest Editor, Automotive Innovation Feature Topic on AI Safety for Autonomous Driving.',
+  },
+  {
+    year: '2026',
+    category: 'Policy and standards',
+    title: 'Took part in the All-Party Parliamentary Group on Artificial Intelligence session on legal and ethical frameworks for autonomous vehicle AI.',
+  },
+  {
+    year: '2026',
+    category: 'Media and public engagement',
+    title: 'Contributed expert commentary to an ITV News report on public trust in robotaxis in London.',
+    url: 'https://www.linkedin.com/feed/update/urn:li:activity:7515836718554705920/',
+  },
   {
     year: '2026',
     category: 'Media and public engagement',
