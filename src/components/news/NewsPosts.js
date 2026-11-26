@@ -31,7 +31,7 @@ const newsPosts = [
 {
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
 	imgUrl: harmoKickoffImage,
-	body: `HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, held its kick-off meeting in Leuven, hosted by Transport & Mobility Leuven. The project models how human driving behaviour changes through learning, familiarity and habituation, a factor largely missing from the models used to develop and validate automated vehicles. CAV-Lab, working with SAFEAD AB and the FZI Research Center for Information Technology, will develop a human-like AI driver that uses neurosymbolic generative AI to combine learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
+	body: `CAV-Lab joined the kick-off of HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, in Leuven. The lab will develop a human-like AI driver that combines learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
 	category: "Project",
 	date: "10/2026"
 	},
@@ -39,14 +39,14 @@ const newsPosts = [
 {
 	title: "Legal and Ethical Frameworks for Autonomous Vehicle AI Discussed in Parliament",
 	imgUrl: parliamentAppgImage,
-	body: `Prof Fallah took part in a session on legal and ethical frameworks in autonomous vehicle AI, hosted by the All-Party Parliamentary Group on Artificial Intelligence. He highlighted three issues for policy: the regulatory difference between "automated" and "autonomous" vehicles, the effect on public finances if robotaxis replace taxi drivers, and cybersecurity threats that target an AI system's perception and decision-making without breaching the vehicle's software.`,
+	body: `Prof Fallah took part in a session on legal and ethical frameworks for autonomous vehicle AI, hosted by the All-Party Parliamentary Group on Artificial Intelligence. The discussion covered AI safety, ethics, cybersecurity and human interaction with automated vehicles.`,
 	category: "Policy",
 	date: "10/2026"
 	},
 
 {
 	title: "Prof Fallah Contributes to ITV News Report on Robotaxis in London",
-	body: `Prof Fallah contributed expert commentary to an ITV News report asking whether Londoners would take a self-driving taxi. Almost everyone interviewed on the street said no, citing trust. His position is that robotaxis could bring more accessible transport and potentially safer journeys, provided their introduction is supported by clear UK regulation, robust safety evidence, accountability when something goes wrong, and continued evaluation after deployment.`,
+	body: `Prof Fallah contributed expert commentary to an ITV News report on public trust in self-driving taxis in London, arguing that robotaxis must be introduced with clear UK regulation, robust safety evidence and accountability when something goes wrong.`,
 	links: [
 		{ label: "LinkedIn post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7515836718554705920/" },
 	],
@@ -56,22 +56,22 @@ const newsPosts = [
 
 {
 	title: "CAV-Lab Visual Positioning Technology Joins Innovate UK ICURe Explore",
-	body: `CAV-Lab researcher Barkin Dagda has joined the Innovate UK ICURe Explore programme, with Prof Fallah as Principal Scientific Advisor, to explore commercial applications of a vision-based continual learning algorithm for positioning and navigation where GPS is denied or unavailable. Candidate markets include drones, smart buildings, construction, agriculture, manufacturing and logistics.`,
+	body: `CAV-Lab researcher Barkin Dagda has joined the Innovate UK ICURe Explore programme, with Prof Fallah as Principal Scientific Advisor, to explore commercial applications of a vision-based continual learning algorithm for positioning and navigation where GPS is unavailable.`,
 	category: "Innovation",
 	date: "09/2026"
 	},
 
 {
-	title: "Keynote on the UK Regulatory Roadmap for Autonomous Vehicles at FISITA-SAE Conference in China",
+	title: "UK Regulatory Roadmap for Autonomous Vehicles Presented at FISITA-SAE in China",
 	imgUrl: china2026Image,
-	body: `Prof Fallah delivered a keynote on the UK's regulatory roadmap for the deployment of autonomous vehicles at the FISITA-SAE Conference in Changchun. During the same visit he gave talks on safe and trustworthy AI for autonomous driving at Tsinghua University in Beijing and at Jiangnan University in Wuxi, and met FAW Group to discuss software-defined and intelligent vehicles.`,
+	body: `Prof Fallah delivered a keynote on the UK's regulatory roadmap for the deployment of autonomous vehicles at the FISITA-SAE Conference in Changchun, China. During the visit he also gave invited talks at Tsinghua University and Jiangnan University and met FAW Group.`,
 	category: "Talk",
 	date: "08/2026"
 	},
 
 {
 	title: "Webinar: Can AI Ever Be a \"Careful and Competent Driver\"?",
-	body: `Prof Fallah and Prof Clare Mutzenich of Loughborough University moderated a webinar on safety, ethics and evidence in automated driving, with Prof John McDermid (University of York), Dr Nick Reed (Reed Mobility) and Jamie Hodsdon (Waymo). The panel examined what "careful and competent" means when the driver is an AI system, whether safety can be captured in a single metric, and what evidence regulators, industry and the public should expect.`,
+	body: `Prof Fallah co-moderated a webinar on safety, ethics and evidence in automated driving with experts from the University of York, Reed Mobility, Waymo and Loughborough University, examining what "careful and competent" means when the driver is an AI system.`,
 	videoUrl: "46nfew-IQ2Y",
 	date: "05/2026"
 	},
