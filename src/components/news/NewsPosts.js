@@ -20,6 +20,9 @@ import aventineImage from '../../assets/images/news/aventine.png';
 import d3ipImage from '../../assets/images/news/D3iP.jpg';
 import malaysia2025Image from '../../assets/images/news/malaysia2025.jpeg';
 import darcImage from '../../assets/images/news/darc.jpg';
+import harmoKickoffImage from '../../assets/images/news/cavlab_harmo_kickoff.jpg';
+import parliamentAppgImage from '../../assets/images/news/cavlab_parliament_appg.jpg';
+import china2026Image from '../../assets/images/news/cavlab_china_2026.jpg';
 
 const NewsPosts = () => {
 
@@ -27,6 +30,7 @@ const newsPosts = [
 
 {
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
+	imgUrl: harmoKickoffImage,
 	body: `HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, held its kick-off meeting in Leuven, hosted by Transport & Mobility Leuven. The project models how human driving behaviour changes through learning, familiarity and habituation, a factor largely missing from the models used to develop and validate automated vehicles. CAV-Lab, working with SAFEAD AB and the FZI Research Center for Information Technology, will develop a human-like AI driver that uses neurosymbolic generative AI to combine learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
 	category: "Project",
 	date: "10/2026"
@@ -34,6 +38,7 @@ const newsPosts = [
 
 {
 	title: "Legal and Ethical Frameworks for Autonomous Vehicle AI Discussed in Parliament",
+	imgUrl: parliamentAppgImage,
 	body: `Prof Fallah took part in a session on legal and ethical frameworks in autonomous vehicle AI, hosted by the All-Party Parliamentary Group on Artificial Intelligence. He highlighted three issues for policy: the regulatory difference between "automated" and "autonomous" vehicles, the effect on public finances if robotaxis replace taxi drivers, and cybersecurity threats that target an AI system's perception and decision-making without breaching the vehicle's software.`,
 	category: "Policy",
 	date: "10/2026"
@@ -58,6 +63,7 @@ const newsPosts = [
 
 {
 	title: "Keynote on the UK Regulatory Roadmap for Autonomous Vehicles at FISITA-SAE Conference in China",
+	imgUrl: china2026Image,
 	body: `Prof Fallah delivered a keynote on the UK's regulatory roadmap for the deployment of autonomous vehicles at the FISITA-SAE Conference in Changchun. During the same visit he gave talks on safe and trustworthy AI for autonomous driving at Tsinghua University in Beijing and at Jiangnan University in Wuxi, and met FAW Group to discuss software-defined and intelligent vehicles.`,
 	category: "Talk",
 	date: "08/2026"
