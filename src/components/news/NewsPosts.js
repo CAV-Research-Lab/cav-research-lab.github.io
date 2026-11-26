@@ -36,20 +36,6 @@ const newsPosts = [
 	},
 
 {
-	title: "Prof Fallah to Lead Surrey's New MSc AI in Engineering",
-	body: `Prof Fallah is Programme Lead for the University of Surrey's new MSc AI in Engineering, which takes its first students in 2027. The programme covers AI across the engineering lifecycle, from conceptual design and optimisation to cyber-physical systems and digital twins. It is built around one professional skill, namely verifying an AI output against first principles, the relevant standard and an independent test, so that graduates can apply AI in work that withstands professional scrutiny.`,
-	category: "Education",
-	date: "11/2026"
-	},
-
-{
-	title: "Prof Fallah to Give Keynote at Westminster eForum Conference on Connected and Autonomous Vehicles",
-	body: `On 14 December 2026, Prof Fallah will deliver a keynote at the Westminster eForum policy conference "Next steps for connected and autonomous vehicles", alongside speakers from Parliament, industry, transport authorities and road safety organisations. The keynote addresses the evidence that should be required before an AI system is trusted to drive on UK roads, and how its safety should be assessed once it is operating.`,
-	category: "Talk",
-	date: "11/2026"
-	},
-
-{
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
 	body: `HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, held its kick-off meeting in Leuven, hosted by Transport & Mobility Leuven. The project models how human driving behaviour changes through learning, familiarity and habituation, a factor largely missing from the models used to develop and validate automated vehicles. CAV-Lab, working with SAFEAD AB and the FZI Research Center for Information Technology, will develop a human-like AI driver that uses neurosymbolic generative AI to combine learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
 	category: "Project",
