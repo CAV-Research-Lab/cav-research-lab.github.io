@@ -23,6 +23,7 @@ import darcImage from '../../assets/images/news/darc.jpg';
 import harmoKickoffImage from '../../assets/images/news/cavlab_harmo_kickoff.jpg';
 import parliamentAppgImage from '../../assets/images/news/cavlab_parliament_appg.jpg';
 import china2026Image from '../../assets/images/news/cavlab_china_2026.jpg';
+import icureExploreImage from '../../assets/images/news/1789378720391.jpeg';
 
 const NewsPosts = () => {
 
@@ -57,6 +58,7 @@ const newsPosts = [
 
 {
 	title: "CAV-Lab Visual Positioning Technology Joins Innovate UK ICURe Explore",
+	imgUrl: icureExploreImage,
 	body: `CAV-Lab researcher Barkin Dagda has joined the Innovate UK ICURe Explore programme, with Prof Fallah as Principal Scientific Advisor, to explore commercial applications of a vision-based continual learning algorithm for positioning and navigation where GPS is unavailable.`,
 	category: "Innovation",
 	date: "09/2026"
