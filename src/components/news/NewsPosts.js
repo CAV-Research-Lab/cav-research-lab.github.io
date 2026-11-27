@@ -46,6 +46,7 @@ const newsPosts = [
 
 {
 	title: "Prof Fallah Contributes to ITV News Report on Robotaxis in London",
+	videoUrl: "34WzxBNVKDg",
 	body: `Prof Fallah contributed expert commentary to an ITV News report on public trust in self-driving taxis in London, arguing that robotaxis must be introduced with clear UK regulation, robust safety evidence and accountability when something goes wrong.`,
 	links: [
 		{ label: "LinkedIn post", url: "https://www.linkedin.com/feed/update/urn:li:activity:7515836718554705920/" },
