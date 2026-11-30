@@ -2,32 +2,31 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import '../../App.css';
 import './AboutUs.css';
-import agilityCar from '../../assets/images/home/agility_car.JPG';
 
 const researchStrands = [
     {
-        title: 'Neurosymbolic decision-making',
-        body: 'Driving policies that pair deep reinforcement learning with logic rules, so that unsafe actions are ruled out while the system learns as well as when it drives.',
+        title: 'Safe and trustworthy AI',
+        body: 'AI for vehicles and robots that behaves safely in situations it has not met before, and whose decisions can be explained and checked.',
     },
     {
-        title: 'Reasoning for foundation models',
-        body: 'Vision-language-action models fine-tuned against Highway Code rules, so that a model able to describe the rules also follows them.',
+        title: 'Automated driving and intelligent mobility',
+        body: 'Decision-making, perception and control for self-driving and connected vehicles, from motorways to busy city streets.',
     },
     {
-        title: 'Safety assurance and regulation',
-        body: 'Methods and evidence for showing that an AI driver meets the careful and competent driver standard, developed with regulators and standards bodies.',
+        title: 'Safety assurance and certification',
+        body: 'Methods and evidence for showing that an automated system is safe enough to deploy, and for monitoring it once it is in service.',
     },
     {
-        title: 'Trustworthy perception and localisation',
-        body: 'Logic-informed vision that holds up under adversarial attack, and camera-based positioning for places where GPS is unavailable.',
+        title: 'Regulation, standards and policy',
+        body: 'Research that informs how automated vehicles are approved and regulated, including what a careful and competent AI driver should mean in practice.',
     },
     {
-        title: 'Safe continual learning',
-        body: 'Learning agents that keep improving after deployment without losing the skills they already have.',
+        title: 'Independent expert analysis',
+        body: 'Impartial technical assessment of how automated driving and driver assistance systems work, where their limits lie and why failures occur.',
     },
     {
-        title: 'Robotics in hazardous environments',
-        body: 'Learning-based control and teleoperation for space, nuclear and off-road robots, including operation under communication delay.',
+        title: 'Robotics and autonomous systems',
+        body: 'Learning-based control and autonomy for robots working in space, nuclear, logistics and other demanding environments.',
     },
 ];
 
@@ -38,11 +37,15 @@ const partnerRoutes = [
     },
     {
         title: 'Government and regulators',
-        body: 'Independent technical advice and expert evidence on the safety, certification and regulation of automated driving.',
+        body: 'Independent advice and evidence on the safety, certification and regulation of automated vehicles and AI.',
+    },
+    {
+        title: 'Legal professionals',
+        body: 'Expert witness reports and independent technical opinion on automated driving and driver assistance technology.',
     },
     {
         title: 'Researchers and students',
-        body: 'PhD and postdoctoral research in neurosymbolic AI, reinforcement learning and safety assurance.',
+        body: 'Collaborative research, and PhD and postdoctoral positions in safe AI and autonomous systems.',
     },
 ];
 
@@ -53,10 +56,10 @@ function AboutUs() {
             <h1 className="section-title"><span className="orange_underline">About Us</span></h1>
 
             <div className="about-lead-grid">
+                <p className="about-lead">
+                    We study how autonomous vehicles and robots can make decisions that people can understand, test and trust.
+                </p>
                 <div className="about-copy">
-                    <p className="about-lead">
-                        We study how autonomous vehicles and robots can make decisions that people can understand, test and trust.
-                    </p>
                     <p>
                         CAV-Lab is a research group in the School of Engineering at the University of Surrey, founded in 2016 by
                         Professor Saber Fallah. Our work is funded by EPSRC, Innovate UK, Horizon Europe and industry partners.
@@ -67,13 +70,9 @@ function AboutUs() {
                         Driver and Vehicle Standards Agency's work on certifying self-driving vehicles.
                     </p>
                 </div>
-                <figure className="about-figure">
-                    <img src={agilityCar} alt="Agility, a scaled autonomous test vehicle, in the CAV-Lab laboratory" loading="lazy" decoding="async" />
-                    <figcaption>Agility, the lab's scaled test vehicle for running AI driving algorithms in real time.</figcaption>
-                </figure>
             </div>
 
-            <h2 className="about-subtitle">What we work on</h2>
+            <h2 className="about-subtitle">Our expertise</h2>
             <ul className="about-strands">
                 {researchStrands.map(({ title, body }) => (
                     <li key={title}>
