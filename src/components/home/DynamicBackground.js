@@ -12,7 +12,7 @@ function DynamicBackground() {
       <div id='company-name'>
         <p className='hero-eyebrow'>Cognitive Autonomous Vehicles Research Lab</p>
         <h1>CAV-Lab</h1>
-        <h3>Advancing safe, trustworthy autonomy for intelligent vehicles and robotic systems.</h3>
+        <h3>AI that reasons as well as it learns, so that autonomous vehicles and robots can be shown to be safe.</h3>
         <div className='hero-actions'>
           <Link className='hero-button hero-button-primary' to='/research'>
             Explore Research

@@ -89,9 +89,10 @@
 }
 
 .hero-button-primary {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  color: #fff;
+  background: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  color: var(--color-dark);
+  text-shadow: none;
 }
 
 .hero-button-secondary {
@@ -101,7 +102,11 @@
 }
 
 .hero-button-primary:hover,
-.hero-button-primary:focus-visible,
+.hero-button-primary:focus-visible {
+  background: #fff;
+  border-color: #fff;
+}
+
 .hero-button-secondary:hover,
 .hero-button-secondary:focus-visible {
   background: rgba(255, 255, 255, 0.12);

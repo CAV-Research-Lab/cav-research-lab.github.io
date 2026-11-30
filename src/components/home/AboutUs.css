@@ -1,10 +1,10 @@
 .about-us-section {
     background: #ffffff;
     color: var(--color-ink);
-    padding: clamp(3.5rem, 6vw, 4.75rem) 1.5rem clamp(4rem, 6vw, 5rem);
+    padding: clamp(3.5rem, 6vw, 5rem) 1.5rem;
 }
 
-.about-us-header {
+.about-inner {
     margin: 0 auto;
     max-width: var(--container);
 }
@@ -15,80 +15,161 @@
     text-align: left;
 }
 
-.about-us-header .section-kicker {
-    color: var(--color-accent-dark);
-    font-size: 0.82rem;
-    font-weight: 800;
-    letter-spacing: 0.16em;
-    margin-bottom: 0.8rem;
-    text-transform: uppercase;
-}
-
-.about-us-intro {
-    color: var(--color-muted);
-    font-size: clamp(1rem, 1.45vw, 1.15rem);
-    line-height: 1.75;
-    margin-top: 1.4rem;
-    max-width: 760px;
-}
-
-.about-us-container {
-    align-items: stretch;
-    display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin: 2.5rem auto 0;
-    max-width: var(--container);
-}
-
-.about-us-content {
-    background: #ffffff;
-    border: 1px solid var(--color-line);
-    border-top: 3px solid var(--color-gold);
-    border-radius: 6px;
-    box-shadow: var(--shadow-card);
-    font-size: 1.02rem;
-    height: 100%;
-    padding: 1.75rem;
-}
-
-.about-card-label {
-    color: var(--color-accent-dark) !important;
-    font-size: 0.78rem;
-    font-weight: 800;
-    letter-spacing: 0.14em;
-    margin-bottom: 0.75rem;
-    text-transform: uppercase;
-}
-
-.about-us-content p {
-    color: var(--color-muted);
-    line-height: 1.7;
-}
-
-.about-us-content p + p {
-    margin-top: 1rem;
-}
-
-.about-us-titles {
-    color: var(--color-ink);
-    font-size: clamp(1.35rem, 2.4vw, 1.8rem);
-    font-weight: bold;
-    margin-bottom: 1.1rem;
-}
-
 .orange_underline {
     border-bottom: 3px solid var(--color-gold);
     padding-bottom: 0.22em;
-   }
+}
+
+/* Who we are */
+.about-lead-grid {
+    align-items: center;
+    display: grid;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    margin-top: 2.5rem;
+}
+
+.about-copy p {
+    color: var(--color-muted);
+    font-size: 1.06rem;
+    line-height: 1.7;
+    max-width: 60ch;
+}
+
+.about-copy p + p {
+    margin-top: 1rem;
+}
+
+.about-copy .about-lead {
+    color: var(--color-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    line-height: 1.32;
+    margin-bottom: 1.4rem;
+}
+
+.about-figure {
+    margin: 0;
+}
+
+.about-figure img {
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+    box-shadow: var(--shadow-soft);
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+.about-figure figcaption {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+}
+
+/* What we work on */
+.about-subtitle {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    margin: clamp(3rem, 5vw, 4rem) 0 1.5rem;
+    text-align: left;
+}
+
+.about-strands {
+    display: grid;
+    gap: 0 2.25rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.about-strands li {
+    border-top: 2px solid var(--color-gold);
+    padding: 1.1rem 0 1.75rem;
+}
+
+.about-strands h3 {
+    font-size: 1.22rem;
+    line-height: 1.25;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.about-strands p {
+    color: var(--color-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.about-link {
+    display: inline-block;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* Work with us */
+.about-partner {
+    background: var(--color-subtle);
+    border: 1px solid var(--color-line);
+    border-radius: 10px;
+    margin-top: clamp(3rem, 5vw, 4rem);
+    padding: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.about-partner h2 {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    margin: 0 0 1.5rem;
+    text-align: left;
+}
+
+.about-routes {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-routes h3 {
+    color: var(--color-accent-dark);
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}
+
+.about-routes p {
+    color: var(--color-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.about-contact {
+    background: var(--color-accent-dark);
+    border-radius: 6px;
+    color: #fff;
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 1.75rem;
+    padding: 0.8rem 1.4rem;
+}
+
+.about-contact:hover,
+.about-contact:focus-visible {
+    background: var(--color-dark);
+    text-decoration: none;
+}
 
 @media screen and (max-width: 960px) {
-    .about-us-container {
+    .about-lead-grid,
+    .about-routes {
         grid-template-columns: 1fr;
     }
 
-    .about-us-content {
-        padding: 1.5rem;
+    .about-strands {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
-  
+
+@media screen and (max-width: 620px) {
+    .about-strands {
+        grid-template-columns: 1fr;
+    }
+}

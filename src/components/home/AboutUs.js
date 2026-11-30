@@ -1,63 +1,104 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import '../../App.css';
 import './AboutUs.css';
-import ScrollAnimation from '../shared/ScrollAnimation';
+import agilityCar from '../../assets/images/home/agility_car.JPG';
 
-const aboutCards = [
+const researchStrands = [
     {
-        title: 'Who We Are',
-        label: 'Research Group',
-        body: [
-            'Established in 2016 by Professor Saber Fallah, CAV-Lab has received research funding from UK and European government programmes, including EPSRC, Innovate UK, H2020, and KTP, as well as industry partners.',
-            'The lab brings together academic researchers, engineers, and AI specialists working at the forefront of connected and autonomous robotics and vehicles. Based in the UK, the team collaborates with national and international companies and universities on projects with global impact.',
-            'Its research culture combines rigorous engineering, AI innovation, and close engagement with real-world mobility challenges to support safer, more capable autonomous systems.',
-        ],
+        title: 'Neurosymbolic decision-making',
+        body: 'Driving policies that pair deep reinforcement learning with logic rules, so that unsafe actions are ruled out while the system learns as well as when it drives.',
     },
     {
-        title: 'What We Do',
-        label: 'Technical Focus',
-        body: [
-            'We develop innovative, human-centred capabilities for autonomous systems using advanced reasoning, machine learning, and artificial intelligence.',
-            'Our research strengthens the intelligence and decision-making capacity of autonomous systems, helping them make trustworthy, safe, and explainable decisions aligned with societal and human expectations.',
-            'This work spans perception, control, learning, simulation, verification, and human-system interaction, with an emphasis on methods that can be evaluated rigorously and transferred toward real-world autonomous platforms.',
-        ],
+        title: 'Reasoning for foundation models',
+        body: 'Vision-language-action models fine-tuned against Highway Code rules, so that a model able to describe the rules also follows them.',
     },
     {
-        title: 'What We Offer',
-        label: 'Partnership',
-        body: [
-            'The lab offers expertise in autonomous robotics and vehicles, safe and trustworthy AI, machine learning, explainable AI, learning control systems, and connected mobility technologies.',
-            'We specialise in AI methods for situational awareness, prediction, decision-making, safety-critical operation, and cyber-threat detection and mitigation.',
-            'Our team supports research collaboration, technical development, experimental validation, and knowledge exchange with partners seeking robust autonomy solutions for transport, robotics, and safety-critical systems.',
-        ],
+        title: 'Safety assurance and regulation',
+        body: 'Methods and evidence for showing that an AI driver meets the careful and competent driver standard, developed with regulators and standards bodies.',
+    },
+    {
+        title: 'Trustworthy perception and localisation',
+        body: 'Logic-informed vision that holds up under adversarial attack, and camera-based positioning for places where GPS is unavailable.',
+    },
+    {
+        title: 'Safe continual learning',
+        body: 'Learning agents that keep improving after deployment without losing the skills they already have.',
+    },
+    {
+        title: 'Robotics in hazardous environments',
+        body: 'Learning-based control and teleoperation for space, nuclear and off-road robots, including operation under communication delay.',
+    },
+];
+
+const partnerRoutes = [
+    {
+        title: 'Industry',
+        body: 'Joint research projects, sponsored PhDs and knowledge transfer partnerships on autonomy, safe AI and connected mobility.',
+    },
+    {
+        title: 'Government and regulators',
+        body: 'Independent technical advice and expert evidence on the safety, certification and regulation of automated driving.',
+    },
+    {
+        title: 'Researchers and students',
+        body: 'PhD and postdoctoral research in neurosymbolic AI, reinforcement learning and safety assurance.',
     },
 ];
 
 function AboutUs() {
     return (
     <section className="about-us-section">
-        <header className="about-us-header">
-            <p className="section-kicker">About CAV-Lab</p>
+        <div className="about-inner">
             <h1 className="section-title"><span className="orange_underline">About Us</span></h1>
-            <p className="about-us-intro">
-                CAV-Lab advances safe, trustworthy AI for autonomous vehicles, robotics, and connected mobility through research with academic and industry partners.
-            </p>
-        </header>
-        <div className="about-us-container">
-            {aboutCards.map(({ title, label, body }) => (
-                <ScrollAnimation animateIn="fadeIn" key={title}>
-                    <article className="about-us-content">
-                        <p className="about-card-label">{label}</p>
-                        <h2 className="about-us-titles">{title}</h2>
-                        {body.map((paragraph) => (
-                            <p key={paragraph}>{paragraph}</p>
-                        ))}
-                    </article>
-                </ScrollAnimation>
-            ))}
-        </div>
-    </section>        
-    );
-  }
 
-  export default AboutUs;
+            <div className="about-lead-grid">
+                <div className="about-copy">
+                    <p className="about-lead">
+                        We study how autonomous vehicles and robots can make decisions that people can understand, test and trust.
+                    </p>
+                    <p>
+                        CAV-Lab is a research group in the School of Engineering at the University of Surrey, founded in 2016 by
+                        Professor Saber Fallah. Our work is funded by EPSRC, Innovate UK, Horizon Europe and industry partners.
+                    </p>
+                    <p>
+                        The research reaches beyond the laboratory. We have contributed to the UK Geospatial Commission report on
+                        location data for self-driving vehicles, to the ISO draft standard on minimal risk manoeuvres, and to the
+                        Driver and Vehicle Standards Agency's work on certifying self-driving vehicles.
+                    </p>
+                </div>
+                <figure className="about-figure">
+                    <img src={agilityCar} alt="Agility, a scaled autonomous test vehicle, in the CAV-Lab laboratory" loading="lazy" decoding="async" />
+                    <figcaption>Agility, the lab's scaled test vehicle for running AI driving algorithms in real time.</figcaption>
+                </figure>
+            </div>
+
+            <h2 className="about-subtitle">What we work on</h2>
+            <ul className="about-strands">
+                {researchStrands.map(({ title, body }) => (
+                    <li key={title}>
+                        <h3>{title}</h3>
+                        <p>{body}</p>
+                    </li>
+                ))}
+            </ul>
+            <Link className="about-link" to="/research">See our research projects</Link>
+
+            <div className="about-partner">
+                <h2>Work with us</h2>
+                <div className="about-routes">
+                    {partnerRoutes.map(({ title, body }) => (
+                        <div key={title}>
+                            <h3>{title}</h3>
+                            <p>{body}</p>
+                        </div>
+                    ))}
+                </div>
+                <a className="about-contact" href="mailto:s.fallah@surrey.ac.uk">Contact Professor Fallah</a>
+            </div>
+        </div>
+    </section>
+    );
+}
+
+export default AboutUs;
