@@ -16,10 +16,7 @@ const TOPIC_COLOURS = {
 const topicStyle = (topic) => ({ '--topic': TOPIC_COLOURS[topic] || '#8f3f24' });
 
 const PostMeta = ({ post }) => (
-  <p className='blog-meta'>
-    <span>{post.source}</span>
-    {post.readTime && <span>{post.readTime}</span>}
-  </p>
+  post.readTime ? <p className='blog-meta'>{post.readTime}</p> : null
 );
 
 /* Decorative figure for the lead article: a learned network feeding a rule tree. */
