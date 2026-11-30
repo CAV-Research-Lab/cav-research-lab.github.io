@@ -2,10 +2,6 @@
     display: block;
 }
 
-.blog-hero {
-    margin-bottom: 2.75rem;
-}
-
 /* Lead article */
 .blog-featured {
     background: var(--color-dark);

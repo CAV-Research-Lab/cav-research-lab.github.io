@@ -51,11 +51,6 @@ export default function Blog() {
   return (
     <>
       <div className='blog-body'>
-        <header className='page-hero blog-hero'>
-          <h1>Blog</h1>
-          <p>Essays from CAV-Lab on safe AI, reasoning and the road to trustworthy autonomous driving.</p>
-        </header>
-
         <article className='blog-featured' style={topicStyle(featured.topic)}>
           <div className='blog-featured-copy'>
             <span className='blog-tag'>Latest article</span>
