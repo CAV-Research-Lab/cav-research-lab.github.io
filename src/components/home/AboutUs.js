@@ -40,10 +40,6 @@ const partnerRoutes = [
         body: 'Independent advice and evidence on the safety, certification and regulation of automated vehicles and AI.',
     },
     {
-        title: 'Legal professionals',
-        body: 'Expert witness reports and independent technical opinion on automated driving and driver assistance technology.',
-    },
-    {
         title: 'Researchers and students',
         body: 'Collaborative research, and PhD and postdoctoral positions in safe AI and autonomous systems.',
     },
