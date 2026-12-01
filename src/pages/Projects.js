@@ -20,7 +20,7 @@ const ProjectCard = ({ project }) => (
   <article className={project.image ? 'research-card research-card-with-media' : 'research-card'}>
     <div className="research-card-content">
       <p className="page-eyebrow">Research Programme</p>
-      <h2>{project.title}</h2>
+      <h2 className="research-title-hidden">{project.title}</h2>
       <p className="research-summary">{project.summary}</p>
       {project.image && (
         <figure className="research-card-media">
