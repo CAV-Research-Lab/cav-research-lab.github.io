@@ -48,6 +48,14 @@ const newsPosts = [
 	},
 
 {
+	title: "Prof Fallah Discusses the Future of AI in Engineering with The Indian Express",
+	videoUrl: "WQ2-2ZMNlHg",
+	body: `In an interview with The Indian Express, Prof Fallah discussed how engineering education should prepare students to work with AI as a co-engineer, while keeping the knowledge and judgement to question its outputs and take responsibility for their designs and decisions.`,
+	category: "Media",
+	date: "12/2026"
+	},
+
+{
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",
 	imgUrl: harmoKickoffImage,
 	body: `CAV-Lab joined the kick-off of HARMO (Human-Aware Road Mobility Optimisation), a new three-year Horizon Europe project, in Leuven. The lab will develop a human-like AI driver that combines learning from data with explicit reasoning about traffic rules, safety constraints and social driving norms.`,
