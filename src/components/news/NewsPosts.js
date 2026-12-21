@@ -25,6 +25,7 @@ import parliamentAppgImage from '../../assets/images/news/cavlab_parliament_appg
 import china2026Image from '../../assets/images/news/cavlab_china_2026.jpg';
 import icureExploreImage from '../../assets/images/news/1789378720391.jpeg';
 import westminsterEforumImage from '../../assets/images/news/cavlab_westminster_eforum_2026.jpg';
+import futureSurreyAwardImage from '../../assets/images/news/cavlab_future_surrey_award.jpg';
 
 const NewsPosts = () => {
 
@@ -40,6 +41,7 @@ const newsPosts = [
 
 {
 	title: "Prof Fallah Receives the Vice-Chancellor's Award for Future Surrey",
+	imgUrl: futureSurreyAwardImage,
 	body: `Prof Fallah received the Vice-Chancellor's Award for Future Surrey from Professor Stephen Jarvis. The award celebrates innovation, creativity and leadership in meeting future challenges, and recognised his AI-powered teaching and learning tool, which makes education more personalised and responsive to each student.`,
 	category: "Award",
 	date: "12/2026"
