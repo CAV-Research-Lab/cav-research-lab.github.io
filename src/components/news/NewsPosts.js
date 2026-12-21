@@ -24,10 +24,26 @@ import harmoKickoffImage from '../../assets/images/news/cavlab_harmo_kickoff.jpg
 import parliamentAppgImage from '../../assets/images/news/cavlab_parliament_appg.jpg';
 import china2026Image from '../../assets/images/news/cavlab_china_2026.jpg';
 import icureExploreImage from '../../assets/images/news/1789378720391.jpeg';
+import westminsterEforumImage from '../../assets/images/news/cavlab_westminster_eforum_2026.jpg';
 
 const NewsPosts = () => {
 
 const newsPosts = [
+
+{
+	title: "Prof Fallah Speaks at Westminster eForum on Next Steps for Autonomous Vehicles",
+	imgUrl: westminsterEforumImage,
+	body: `Prof Fallah spoke at the Westminster eForum conference on connected and autonomous vehicles, chaired by Ruth Cadbury MP and Lord Berkeley. He asked whether autonomous vehicles can drive as safely as careful and competent human drivers, and called for measurable criteria and AI that can reason about context.`,
+	category: "Policy",
+	date: "12/2026"
+	},
+
+{
+	title: "Prof Fallah Receives the Vice-Chancellor's Award for Future Surrey",
+	body: `Prof Fallah received the Vice-Chancellor's Award for Future Surrey from Professor Stephen Jarvis. The award celebrates innovation, creativity and leadership in meeting future challenges, and recognised his AI-powered teaching and learning tool, which makes education more personalised and responsive to each student.`,
+	category: "Award",
+	date: "12/2026"
+	},
 
 {
 	title: "HARMO Kicks Off: Horizon Europe Project on Human-Aware Automated Driving",

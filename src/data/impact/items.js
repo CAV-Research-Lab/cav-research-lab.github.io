@@ -346,6 +346,16 @@ export const publicationGroups = [
 const cvImpactItems = [
   {
     year: '2026',
+    category: 'Awards and recognition',
+    title: "Vice-Chancellor's Award for Future Surrey, University of Surrey, recognising an AI-powered teaching and learning tool.",
+  },
+  {
+    year: '2026',
+    category: 'Policy and standards',
+    title: 'Speaker at the Westminster eForum policy conference "Next steps for connected and autonomous vehicles", on what careful and competent driving should mean for AI.',
+  },
+  {
+    year: '2026',
     category: 'Public engagement',
     title: 'Keynote at the FISITA-SAE Conference in Changchun on the UK regulatory roadmap for autonomous vehicle deployment, with invited talks at Tsinghua University and Jiangnan University.',
   },
@@ -478,6 +488,7 @@ const impactCategoryOrder = [
   'Policy and standards',
   'Public engagement',
   'Media and public engagement',
+  'Awards and recognition',
 ];
 
 const impactYears = Array.from(new Set([
