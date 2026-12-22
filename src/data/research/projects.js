@@ -59,7 +59,7 @@ export const fundingGroups = [
     title: 'EPSRC:',
     items: [
       'Adaptation, Validation and Assurance of Foundation AI Models for Brand Specific Experiences including Off-road Driving (£150K), co-funded by Jaguar Land Rover, Oct. 2027 – Oct. 2031.',
-      'Vision-based Localisation Using Satellite Imagery (£80K), Oct. 2022 – present.',
+      'Vision-based Localisation Using Satellite Imagery (£80K), Oct. 2022 – Oct. 2026.',
       'Predictive Fault-detection for Autonomous Mobile Robots (£50K), Principal Investigator, March 2021 – March 2022.',
       'Future AI and Robotics for Space (£7M), Nov. 2017 – March 2022.',
       'End-to-End Deep Learning Control for Connected Autonomous Vehicles (£70K), Sept. 2017 – Sept. 2021.',
