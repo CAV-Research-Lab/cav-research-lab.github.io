@@ -69,6 +69,7 @@ export const fundingGroups = [
   {
     title: 'InnovateUK:',
     items: [
+      'MASSDRIVE: Methods for Assurance of Self-Driving Vehicles, Mar. 2024 – Sep. 2024.',
       'A Digital Twin Simulation Platform for an AI-powered AMR for Warehousing, Aug. 2023 – Dec. 2023.',
       'Research to Consider the Future UK Opportunities in Active Debris Removal and in Orbit Servicing, Jan. 2022 – June 2022.',
       'GPR for Localisation of Autonomous Vehicles (£100K) , Oct. 2018 – May 2019.',
